@@ -1,0 +1,7 @@
+{
+    "mappings": {
+        "HELLO": {
+            "type": "media_play_pause"
+        }
+    }
+}

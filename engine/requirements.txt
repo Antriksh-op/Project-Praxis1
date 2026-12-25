@@ -1,0 +1,6 @@
+opencv-python
+mediapipe>=0.10.30
+pyautogui
+numpy
+websockets>=13.0
+Pillow>=11.0
